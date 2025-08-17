@@ -957,6 +957,61 @@
             padding: 8px;
         }
         
+        /* GitHub Button Styles */
+        .github-btn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(13, 230, 140, 0.1);
+            color: #0de68c;
+            border: 2px solid #0de68c;
+            border-radius: 6px;
+            padding: 8px 14px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            width: fit-content;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .github-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(13, 230, 140, 0.2), transparent);
+            transition: left 0.6s ease;
+        }
+        
+        .github-btn:hover::before {
+            left: 100%;
+        }
+        
+        .github-btn:hover {
+            background: rgba(13, 230, 140, 0.2);
+            border-color: #02e9ff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(13, 230, 140, 0.3);
+            color: #02e9ff;
+        }
+        
+        .github-icon {
+            width: 14px;
+            height: 14px;
+            fill: currentColor;
+        }
+        
+        .github-text {
+            position: relative;
+            z-index: 2;
+            font-size: 13px;
+        }
+        
         .contact-section {
             display: flex;
             flex-direction: column;
@@ -1511,11 +1566,11 @@ Outside of coding and design, I'm passionate about learning, experimenting with 
                             <h3 class="project-title">Legal Lease</h3>
                         </div>
                         <div class="project-content">
-                            <a href="https://github.com/sreeyamenon/legal-lease" target="_blank" class="code-link">
-                                <span class="code-text">Code</span>
-                                <div class="code-icon">
-                                    <img src="assets/images/img_arrow_1.svg" alt="Code Link" />
-                                </div>
+                            <a href="https://github.com/sreeyamenon/legal-lease" target="_blank" class="github-btn">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" class="github-icon">
+                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                                </svg>
+                                <span class="github-text">View on GitHub</span>
                             </a>
                             <img src="assets/images/img_screenshot_2025_08_16.png" alt="Legal Lease Project" class="project-image" />
                             <p class="project-description">An AI-driven platform that simplifies Indian Penal Law, empowering self-represented litigants to navigate legal processes with confidence. With multilingual support, a virtual legal assistant, and advanced research tools, it makes justice more accessible and inclusive.</p>
@@ -1528,11 +1583,11 @@ Outside of coding and design, I'm passionate about learning, experimenting with 
                             <h3 class="project-title">Daily Wellbeing</h3>
                         </div>
                         <div class="project-content">
-                            <a href="https://github.com/sreeyamenon/daily-wellbeing" target="_blank" class="code-link">
-                                <span class="code-text">Code</span>
-                                <div class="code-icon">
-                                    <img src="assets/images/img_arrow_1.svg" alt="Code Link" />
-                                </div>
+                            <a href="https://github.com/sreeyamenon/daily-wellbeing" target="_blank" class="github-btn">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" class="github-icon">
+                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                                </svg>
+                                <span class="github-text">View on GitHub</span>
                             </a>
                             <img src="assets/images/img_screenshot_2025_08_16_270x158.png" alt="Daily Wellbeing Project" class="project-image" />
                             <p class="project-description">A smart reminder app that helps users stay healthy by scheduling personalized alerts for drinking water and sleep. Notifications are triggered with a built-in player at user-defined times.</p>
@@ -1545,11 +1600,11 @@ Outside of coding and design, I'm passionate about learning, experimenting with 
                             <h3 class="project-title">Calorie App</h3>
                         </div>
                         <div class="project-content">
-                            <a href="https://github.com/sreeyamenon/calorie-app" target="_blank" class="code-link">
-                                <span class="code-text">Code</span>
-                                <div class="code-icon">
-                                    <img src="assets/images/img_arrow_1.svg" alt="Code Link" />
-                                </div>
+                            <a href="https://github.com/sreeyamenon/calorie-app" target="_blank" class="github-btn">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" class="github-icon">
+                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                                </svg>
+                                <span class="github-text">View on GitHub</span>
                             </a>
                             <img src="assets/images/img_screenshot_2025_08_16_224x248.png" alt="Calorie App Project" class="project-image" />
                             <p class="project-description">A Flutter-based app that uses TensorFlow to detect food items from photos and instantly provide calorie information, helping users track their diet easily.</p>
